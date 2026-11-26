@@ -15,7 +15,7 @@
 </p>
 <h3 align="center">
   <img height="540px" src="./assets/sonyAgentMap.png" alt="sony agent protocol is in progress..." title="sony agent protocol is in progress...">
-  <br>又被打了，陸續回復中... <br>
+  <br>又被打了，陸續恢复中... <br>
   <img width="647" height="435" alt="image" src="https://github.com/user-attachments/assets/08c55a6c-64d2-4bca-b00e-328401e493d9" />
 
   <br>⚠️感謝大力支持的朋友! 考慮到PS5🧱的問題，計劃擴容專屬伺服器，目前專屬特工已持續加入輕量級網遊的支持，即使給PS5掛上專屬端口也能正常串流連網遊戲，初期已適配遊戲：死亡擱淺1\2、NBA2k27、FC27、eFootball、消失的光芒2、異環、獵殺：對決（HUNT）、異塵餘生76、絕地戰兵2、暗黑破壞神IV、Minecraft系列、刺客教條系列、原神、絕區零……歡迎許願加入（暫不考慮競技類網遊）⚠️
