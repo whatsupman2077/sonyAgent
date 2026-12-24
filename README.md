@@ -15,7 +15,7 @@
 </p>
 <h3 align="center">
   <img height="540px" src="./assets/sonyAgentMap.png" alt="sony agent protocol is in progress..." title="sony agent protocol is in progress...">
-  <br>⚠️感謝大力支持的朋友! 考慮到PS5🧱的問題，已完成專屬伺服器10倍擴容！目前專屬特工已持續加入輕量級網遊的支持，即使給PS5掛上專屬端口也能正常串流連網遊戲，初期已適配遊戲：死亡擱淺1\2、NBA2k27、FC27、eFootball、消失的光芒2、異環、獵殺：對決（HUNT）、異塵餘生76、絕地戰兵2、暗黑破壞神IV、Minecraft系列、刺客教條系列、原神、絕區零……歡迎許願加入（暫不考慮競技類網遊）⚠️
+  <br>⚠️感謝大力支持的朋友! 考慮到PS5🧱的問題，已完成專屬伺服器10倍擴容！目前專屬特工已持續加入輕量級網遊的支持，即使給PS5掛上專屬端口也能正常串流連網遊戲，初期已適配遊戲：死亡擱淺1\2、NBA2k27、FC26、eFootball、消失的光芒2、異環、獵殺：對決（HUNT）、異塵餘生76、絕地戰兵2、暗黑破壞神IV、Minecraft系列、刺客教條系列、原神、鳴潮、絕區零、星穹鐵道、終末地、幻塔、無限暖暖、白銀之城、幻獸帕魯、決勝時刻系列、跑車浪漫旅7、漫威鬥魂、漫威宇宙入侵、魔物獵人荒野、極限共和國、戰地風雲6、空戰奇兵8……歡迎許願加入⚠️
 </h3>
 <H1 align="center""> s &nbsp; o &nbsp; n &nbsp; y &nbsp; a &nbsp; g &nbsp; e &nbsp; n &nbsp; t &nbsp; . &nbsp; c &nbsp; o &nbsp; m </H1>
 <H1 align="center"><img width="20" src="https://img.icons8.com/?size=100&id=OafC2pWK4RV4&format=png&color=000000" /><img width="20" src="https://img.icons8.com/?size=100&id=WQgynbTLjuXX&format=png&color=000000" /> 8 &nbsp; 1 &nbsp; 5 &nbsp; 0 <img width="20" src="https://img.icons8.com/?size=100&id=WQgynbTLjuXX&format=png&color=000000" /><img width="20" src="https://img.icons8.com/?size=100&id=OafC2pWK4RV4&format=png&color=000000" /></H1>
